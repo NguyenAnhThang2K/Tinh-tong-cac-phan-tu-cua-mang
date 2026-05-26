@@ -1,0 +1,14 @@
+C:\Users\nguye\RiderProjects\Tinh-tong-cac-phan-tu-cua-mang\Tinh-tong-cac-phan-tu-cua-mang\bin\Debug\net9.0\Tinh-tong-cac-phan-tu-cua-mang.exe
+C:\Users\nguye\RiderProjects\Tinh-tong-cac-phan-tu-cua-mang\Tinh-tong-cac-phan-tu-cua-mang\bin\Debug\net9.0\Tinh-tong-cac-phan-tu-cua-mang.deps.json
+C:\Users\nguye\RiderProjects\Tinh-tong-cac-phan-tu-cua-mang\Tinh-tong-cac-phan-tu-cua-mang\bin\Debug\net9.0\Tinh-tong-cac-phan-tu-cua-mang.runtimeconfig.json
+C:\Users\nguye\RiderProjects\Tinh-tong-cac-phan-tu-cua-mang\Tinh-tong-cac-phan-tu-cua-mang\bin\Debug\net9.0\Tinh-tong-cac-phan-tu-cua-mang.dll
+C:\Users\nguye\RiderProjects\Tinh-tong-cac-phan-tu-cua-mang\Tinh-tong-cac-phan-tu-cua-mang\bin\Debug\net9.0\Tinh-tong-cac-phan-tu-cua-mang.pdb
+C:\Users\nguye\RiderProjects\Tinh-tong-cac-phan-tu-cua-mang\Tinh-tong-cac-phan-tu-cua-mang\obj\Debug\net9.0\Tinh-tong-cac-phan-tu-cua-mang.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\RiderProjects\Tinh-tong-cac-phan-tu-cua-mang\Tinh-tong-cac-phan-tu-cua-mang\obj\Debug\net9.0\Tinh-tong-cac-phan-tu-cua-mang.AssemblyInfoInputs.cache
+C:\Users\nguye\RiderProjects\Tinh-tong-cac-phan-tu-cua-mang\Tinh-tong-cac-phan-tu-cua-mang\obj\Debug\net9.0\Tinh-tong-cac-phan-tu-cua-mang.AssemblyInfo.cs
+C:\Users\nguye\RiderProjects\Tinh-tong-cac-phan-tu-cua-mang\Tinh-tong-cac-phan-tu-cua-mang\obj\Debug\net9.0\Tinh-tong-cac-phan-tu-cua-mang.csproj.CoreCompileInputs.cache
+C:\Users\nguye\RiderProjects\Tinh-tong-cac-phan-tu-cua-mang\Tinh-tong-cac-phan-tu-cua-mang\obj\Debug\net9.0\Tinh-tong-cac-phan-tu-cua-mang.dll
+C:\Users\nguye\RiderProjects\Tinh-tong-cac-phan-tu-cua-mang\Tinh-tong-cac-phan-tu-cua-mang\obj\Debug\net9.0\refint\Tinh-tong-cac-phan-tu-cua-mang.dll
+C:\Users\nguye\RiderProjects\Tinh-tong-cac-phan-tu-cua-mang\Tinh-tong-cac-phan-tu-cua-mang\obj\Debug\net9.0\Tinh-tong-cac-phan-tu-cua-mang.pdb
+C:\Users\nguye\RiderProjects\Tinh-tong-cac-phan-tu-cua-mang\Tinh-tong-cac-phan-tu-cua-mang\obj\Debug\net9.0\Tinh-tong-cac-phan-tu-cua-mang.genruntimeconfig.cache
+C:\Users\nguye\RiderProjects\Tinh-tong-cac-phan-tu-cua-mang\Tinh-tong-cac-phan-tu-cua-mang\obj\Debug\net9.0\ref\Tinh-tong-cac-phan-tu-cua-mang.dll
